@@ -11,7 +11,8 @@
 
 ### 1, Product picture
 
-![ESP32 Advance HMI 5inch AI display](https://www.elecrow.com/media/catalog/product/cache/9e67447b006ee4d9559353b91d12add5/e/s/esp32_advance_hmi_5.0inch_display.jpg)
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/8d0afdae-2ddd-47f0-99e4-833a2fb34872" />
+
 
 ### 2, Product version number
 
@@ -20,7 +21,8 @@
 | 1    | V1.0     | V1.0     | old |
 | 2    | V1.1     | V1.1     | old |
 | 3    | V1.2     | V1.2     | old |
-| 4    | V1.3     | V1.2     | latest |
+| 4    | V1.3     | V1.2     | old |
+| 5    | V1.5     | V1.2     | latest |
 
 ### Version update points:
 
@@ -39,6 +41,10 @@ The buzzer control principle mirrors that of the backlight: sending 246 activate
 ④ **Version 1.2** ,Only the button component has been updated. All other hardware and I/O pins remain the same as in the previous version.
 
 ⑤ **Version 1.3** is simply an update to the previous version that modifies the packaging of the touchscreen FPC connector. There are no other differences.
+
+⑥ **Version 1.4/1.5:**
+
+The new version features upgraded button hardware and includes new authentication screen printing.
 
 ### 3, product information
 

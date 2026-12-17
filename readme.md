@@ -42,7 +42,7 @@ The buzzer control principle mirrors that of the backlight: sending 246 activate
 
 ⑤ **Version 1.3** is simply an update to the previous version that modifies the packaging of the touchscreen FPC connector. There are no other differences.
 
-⑥ **Version 1.4/1.5:**
+⑥ **Version 1.5:**
 
 The new version features upgraded button hardware and includes new authentication screen printing.
 
